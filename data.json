@@ -1,12 +1,29 @@
 {
-  "kapal": {
-    "nama": "",
-    "voyage": "",
-    "opc": "0",
-    "pcc": "0",
-    "total": "0",
-    "statusKapal": "",
-    "statusOperasi": "",
-    "update": ""
-  }
+  "periode": "Kamis, 03 Desember 2026",
+  "lastUpdate": "Data terakhir diperbarui : Jumat, 04 Desember 2026 10.27 WITA",
+  "totalOPC": 1210.54,
+  "totalPCC": 1187.46,
+  "totalBag": 1025.5,
+  "totalBulk": 1372.5,
+  "grandTotal": 2398,
+  "bulanOPC": 3236.1499999999996,
+  "bulanPCC": 4385.28,
+  "bulanBag": 3783.5,
+  "bulanBulk": 3837.9300000000003,
+  "bulanTotal": 7621.43,
+  "labelTanggal": [
+    "03-12-26"
+  ],
+  "dataProduksi": [
+    2398
+  ],
+  "stokSilo": {
+    "opc": 3152.714,
+    "pcc": 1316.097
+  },
+  "tahunOPC": 142991.22000000006,
+  "tahunPCC": 198587.38000000003,
+  "tahunBag": 180484.75000000003,
+  "tahunBulk": 161093.85000000006,
+  "tahunTotal": 341578.6000000001
 }
