@@ -307,5 +307,14 @@
   },
   {
     "tahun": 2026
+  },
+  {
+    "tahun": 2026,
+    "periode": "Kamis, 03 Desember 2026",
+    "totalOPC": 1210.54,
+    "totalPCC": 1187.46,
+    "totalBag": 1025.5,
+    "totalBulk": 1372.5,
+    "grandTotal": 2398
   }
 ]
