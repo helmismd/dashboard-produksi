@@ -207,9 +207,6 @@
     "grandTotal": 531.49
   },
   {
-    "tahun": 2026
-  },
-  {
     "tahun": 2026,
     "periode": "Senin, 24 Agustus 2026",
     "totalOPC": 859.63,
@@ -307,5 +304,8 @@
     "totalBag": 0,
     "totalBulk": 0,
     "grandTotal": 0
+  },
+  {
+    "tahun": 2026
   }
 ]
