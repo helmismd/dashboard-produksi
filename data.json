@@ -27,13 +27,13 @@
   "tahunBulk": 163732.48000000007,
   "tahunTotal": 345814.4300000001,
   "kapal": {
-    "nama": ": TL-XIX",
-    "voyage": "VOY. 2026-021.",
-    "opc": "4.153,747 mts",
-    "pcc": "4.105,661 mts",
-    "total": "8.259,408 mts",
-    "statusKapal": "🚢 BERLAYAR",
+    "nama": "KM.TL-XVIII",
+    "voyage": "025/12/2026",
+    "opc": "3.154,787 Mts",
+    "pcc": "5.029,975 Mts",
+    "total": "8.184,762 Mts",
+    "statusKapal": "🏗️ SANDAR DI JETTY PALARAN",
     "statusOperasi": "Kegiatan bongkar berlanjut.",
-    "update": "08/12/2026 09:27"
+    "update": "08/12/2026 09:29"
   }
 }
