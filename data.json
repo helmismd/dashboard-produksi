@@ -25,5 +25,15 @@
   "tahunPCC": 200238.45000000004,
   "tahunBag": 182081.95000000004,
   "tahunBulk": 163732.48000000007,
-  "tahunTotal": 345814.4300000001
+  "tahunTotal": 345814.4300000001,
+  "kapal": {
+    "nama": ": TL-XIX",
+    "voyage": "VOY. 2026-021.",
+    "opc": "4.153,747 mts",
+    "pcc": "4.105,661 mts",
+    "total": "8.259,408 mts",
+    "statusKapal": "🚢 BERLAYAR",
+    "statusOperasi": "Full Away Tujuan: Samarinda / ETA: 10/12/2026 05:00",
+    "update": "08/12/2026 09:26"
+  }
 }
