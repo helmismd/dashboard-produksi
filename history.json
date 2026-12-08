@@ -316,5 +316,14 @@
     "totalBag": 1025.5,
     "totalBulk": 1372.5,
     "grandTotal": 2398
+  },
+  {
+    "tahun": 2026,
+    "periode": "Senin, 07 Desember 2026",
+    "totalOPC": 346.41,
+    "totalPCC": 65,
+    "totalBag": 65,
+    "totalBulk": 346.41,
+    "grandTotal": 411.41
   }
 ]
