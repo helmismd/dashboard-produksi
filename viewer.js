@@ -76,7 +76,7 @@ document.getElementById("tahunBulk").textContent =
 document.getElementById("tahunTotal").textContent =
     formatTon(data.tahunTotal);
 
-const RKAP = 659465;
+const RKAP = 600523;
 
 const persenRKAP =
     (data.tahunTotal / RKAP) * 100;
