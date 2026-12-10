@@ -1,39 +1,39 @@
 {
-  "periode": "Senin, 07 Desember 2026",
-  "lastUpdate": "Data terakhir diperbarui : Selasa, 08 Desember 2026 09.24 WITA",
-  "totalOPC": 346.41,
-  "totalPCC": 65,
-  "totalBag": 65,
-  "totalBulk": 346.41,
-  "grandTotal": 411.41,
-  "bulanOPC": 5820.91,
-  "bulanPCC": 6036.349999999999,
-  "bulanBag": 5380.7,
-  "bulanBulk": 6476.5599999999995,
-  "bulanTotal": 11857.26,
+  "periode": "Rabu, 09 Desember 2026",
+  "lastUpdate": "Data terakhir diperbarui : Kamis, 10 Desember 2026 13.48 WITA",
+  "totalOPC": 1300.23,
+  "totalPCC": 1067.9,
+  "totalBag": 823.5,
+  "totalBulk": 1544.63,
+  "grandTotal": 2368.13,
+  "bulanOPC": 7121.139999999999,
+  "bulanPCC": 9235.759999999998,
+  "bulanBag": 7591.7,
+  "bulanBulk": 8765.2,
+  "bulanTotal": 16356.900000000001,
   "labelTanggal": [
-    "07-12-26"
+    "09-12-26"
   ],
   "dataProduksi": [
-    411.41
+    2368.13
   ],
   "stokSilo": {
-    "opc": 182.117,
-    "pcc": 1554.41
+    "opc": 1843.566,
+    "pcc": 1943.236
   },
-  "tahunOPC": 145575.98000000007,
-  "tahunPCC": 200238.45000000004,
-  "tahunBag": 182081.95000000004,
-  "tahunBulk": 163732.48000000007,
-  "tahunTotal": 345814.4300000001,
+  "tahunOPC": 146876.21000000008,
+  "tahunPCC": 203437.86000000004,
+  "tahunBag": 184292.95000000004,
+  "tahunBulk": 166021.12000000008,
+  "tahunTotal": 350314.0700000001,
   "kapal": {
-    "nama": "KM.TL-XVIII",
-    "voyage": "025/12/2026",
-    "opc": "3.154,787 Mts",
-    "pcc": "5.029,975 Mts",
-    "total": "8.184,762 Mts",
-    "statusKapal": "🏗️ SANDAR DI JETTY PALARAN",
-    "statusOperasi": "Kegiatan bongkar berlanjut.",
-    "update": "08/12/2026 09:29"
+    "nama": ": TL-XIX",
+    "voyage": "VOY. 2026-021.",
+    "opc": "4.153,747 mts",
+    "pcc": "4.105,661 mts",
+    "total": "8.259,408 mts",
+    "statusKapal": "⚓ BERLABUH",
+    "statusOperasi": "11. 12 : Selesai berlabuh jangkar fi pendingin menunggu air pasang,",
+    "update": "10/12/2026 13:51"
   }
 }
