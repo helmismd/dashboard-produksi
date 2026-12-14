@@ -27,13 +27,13 @@
   "tahunBulk": 169311.36,
   "tahunTotal": 356835.56000000006,
   "kapal": {
-    "nama": ": TL-XIX",
-    "voyage": "VOY. 2026-021.",
-    "opc": "4153,281 mt",
-    "pcc": "4105,368 mt",
-    "total": "8.259,408 mts",
-    "statusKapal": "🚢 APPROACH JETTY",
-    "statusOperasi": "12. 40 : Tug line off",
-    "update": "14/12/2026 09:39"
+    "nama": "KM.TL-XVIII",
+    "voyage": "026/12/2026",
+    "opc": "4.121,322 Mts",
+    "pcc": "4.075,747 Mts",
+    "total": "8.197,069 Mts",
+    "statusKapal": "🚢 BERLAYAR",
+    "statusOperasi": "Full Away/B.O.S.V",
+    "update": "14/12/2026 09:42"
   }
 }
