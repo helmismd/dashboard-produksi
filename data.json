@@ -1,39 +1,39 @@
 {
-  "periode": "Rabu, 09 Desember 2026",
-  "lastUpdate": "Data terakhir diperbarui : Kamis, 10 Desember 2026 13.48 WITA",
-  "totalOPC": 1300.23,
-  "totalPCC": 1067.9,
-  "totalBag": 823.5,
-  "totalBulk": 1544.63,
-  "grandTotal": 2368.13,
-  "bulanOPC": 7121.139999999999,
-  "bulanPCC": 9235.759999999998,
-  "bulanBag": 7591.7,
-  "bulanBulk": 8765.2,
-  "bulanTotal": 16356.900000000001,
+  "periode": "Minggu, 13 Desember 2026",
+  "lastUpdate": "Data terakhir diperbarui : Senin, 14 Desember 2026 09.39 WITA",
+  "totalOPC": 394.76,
+  "totalPCC": 450.2,
+  "totalBag": 421,
+  "totalBulk": 423.96,
+  "grandTotal": 844.96,
+  "bulanOPC": 10109.289999999999,
+  "bulanPCC": 12769.099999999999,
+  "bulanBag": 10822.95,
+  "bulanBulk": 12055.44,
+  "bulanTotal": 22878.39,
   "labelTanggal": [
-    "09-12-26"
+    "13-12-26"
   ],
   "dataProduksi": [
-    2368.13
+    844.96
   ],
   "stokSilo": {
-    "opc": 1843.566,
-    "pcc": 1943.236
+    "opc": 2729.358,
+    "pcc": 2589.19
   },
-  "tahunOPC": 146876.21000000008,
-  "tahunPCC": 203437.86000000004,
-  "tahunBag": 184292.95000000004,
-  "tahunBulk": 166021.12000000008,
-  "tahunTotal": 350314.0700000001,
+  "tahunOPC": 149864.36,
+  "tahunPCC": 206971.20000000004,
+  "tahunBag": 187524.20000000004,
+  "tahunBulk": 169311.36,
+  "tahunTotal": 356835.56000000006,
   "kapal": {
     "nama": ": TL-XIX",
     "voyage": "VOY. 2026-021.",
-    "opc": "4.153,747 mts",
-    "pcc": "4.105,661 mts",
+    "opc": "4153,281 mt",
+    "pcc": "4105,368 mt",
     "total": "8.259,408 mts",
-    "statusKapal": "🏗️ SANDAR DI JETTY PALARAN",
-    "statusOperasi": "Start Discharging Jenis semen: Type PCC / GPS Live",
-    "update": "10/12/2026 19:31"
+    "statusKapal": "🚢 APPROACH JETTY",
+    "statusOperasi": "12. 40 : Tug line off",
+    "update": "14/12/2026 09:39"
   }
 }
